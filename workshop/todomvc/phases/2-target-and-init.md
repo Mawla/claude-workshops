@@ -14,7 +14,7 @@
    npm run dev
    ```
 
-   Open [http://localhost:5173](http://localhost:5173). Add a few todos. Tick one. Reload the page — they should still be there. (Zustand persists to `localStorage`.)
+   Open [http://localhost:5273](http://localhost:5273). Add a few todos. Tick one. Reload the page — they should still be there. (Zustand persists to `localStorage`.)
 
 2. Back in the Claude session, drop the placeholder `CLAUDE.md` in:
 
@@ -41,7 +41,7 @@
 ## Pitfalls
 
 - **`npm run dev` fails?** Check Node version (`node -v` must be 20+) and re-run `npm install`.
-- **Port 5173 in use?** Vite will pick the next free port and tell you. Use that one.
+- **Port 5273 in use?** Vite is set to `strictPort` so it'll fail rather than silently pick another. Edit `target/todomvc/vite.config.ts` and bump the port, or kill whatever's on 5273.
 - **`/init` writes a giant file?** That's fine for this workshop. In real projects, you'll want to trim it.
 
 ## By the end of this phase you should…

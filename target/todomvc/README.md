@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173). Add a few todos. Reload the page. They'll stick around.
+Open [http://localhost:5273](http://localhost:5273). Add a few todos. Reload the page. They'll stick around.
 
 ## Test it
 
@@ -23,7 +23,7 @@ Other scripts:
 
 | Script | What it does |
 |---|---|
-| `npm run dev` | Vite dev server on `:5173` |
+| `npm run dev` | Vite dev server on `:5273` |
 | `npm run build` | Type-check then build to `dist/` |
 | `npm run typecheck` | `tsc -b --noEmit` |
 | `npm run lint` | ESLint over the repo |

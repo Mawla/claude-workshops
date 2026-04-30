@@ -10,7 +10,7 @@ React 18 + TypeScript + Vite + Vitest + Zustand (persisted to `localStorage`).
 
 | Script | What |
 |---|---|
-| `npm run dev` | Vite dev server on `:5173` |
+| `npm run dev` | Vite dev server on `:5273` |
 | `npm test -- --run` | Vitest, single run |
 | `npm run build` | Type-check + build to `dist/` |
 | `npm run typecheck` | `tsc -b --noEmit` |
