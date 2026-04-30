@@ -10,3 +10,5 @@ coverage/
 .vscode/
 .vite/
 .claude/settings.local.json
+
+.claude/worktrees/
